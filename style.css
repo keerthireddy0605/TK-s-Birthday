@@ -1,0 +1,141 @@
+body {
+    background-color: #A5B68D;
+    font-family: Georgia, serif ;
+}
+
+h1 {
+    text-align: center;
+    color: black;
+}
+
+.content {
+    display: flex;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+.left-section {
+    flex: 1;
+}
+
+pre {
+    background-color: beige;
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+.main-img {
+    max-width: 40%;
+    margin-left: 30px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+}
+
+.gif-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.gif-container p {
+    margin: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.inside {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 30px;
+}
+
+.inside h2 {
+    margin-top: 20px;
+    font-size: 26px;
+    color: #ff4d4d;
+}
+
+.his-photo img {
+    width: 300px;
+    height: auto;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.gifts-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.gift {
+    text-align: center;
+}
+
+.gift h3 {
+    font-size: 22px;
+    color: #333;
+}
+
+.gift img {
+    width: 250px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.gift img:hover {
+    transform: scale(1.1);
+    box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+
+.his-photo-slideshow {
+    position: relative;
+    width: 400px;   /* Rectangle width */
+    height: 300px;  /* Rectangle height */
+    margin: 20px auto;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0,0,0,0.3);
+    border-radius: 10px; /* Slight rounded corners */
+}
+
+.his-photo-slideshow img {
+    position: absolute;
+    max-width: 100%;
+    max-height: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Perfect center */
+    background-color: #f9f3ff;
+    opacity: 0;
+    animation: fade 9s infinite;
+}
+
+
+
+.his-photo-slideshow img:nth-child(1) {
+    animation-delay: 0s;
+}
+.his-photo-slideshow img:nth-child(2) {
+    animation-delay: 3s;
+}
+.his-photo-slideshow img:nth-child(3) {
+    animation-delay: 6s;
+}
+
+@keyframes fade {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    30% { opacity: 1; }
+    40% { opacity: 0; }
+    100% { opacity: 0; }
+}
